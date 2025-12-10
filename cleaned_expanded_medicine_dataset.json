@@ -1,0 +1,1048 @@
+[
+  {
+    "id": 1,
+    "name": "Amoxicillin",
+    "genericName": "Amoxicillin",
+    "description": "Antibiotic used to treat various bacterial infections.",
+    "dosage": "250mg capsule",
+    "form": "capsule",
+    "category": "Antibiotic",
+    "symptoms": [
+      "bacterial infection",
+      "sore throat (bacterial)",
+      "ear infection"
+    ],
+    "contraindications": [
+      "penicillin allergy"
+    ],
+    "sideEffects": [
+      "nausea",
+      "diarrhea",
+      "rash"
+    ],
+    "activeIngredients": [
+      "Amoxicillin"
+    ],
+    "status": "Prescription Only",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Sugar Land, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Loratadine (Claritin)",
+    "genericName": "Loratadine",
+    "description": "Non-drowsy antihistamine for allergy relief.",
+    "dosage": "10mg tablet",
+    "form": "tablet",
+    "category": "Antihistamine",
+    "symptoms": [
+      "sneezing",
+      "runny nose",
+      "itchy throat",
+      "itchy eyes",
+      "allergies"
+    ],
+    "contraindications": [
+      "liver disease",
+      "kidney disease"
+    ],
+    "sideEffects": [
+      "headache",
+      "nervousness",
+      "fatigue"
+    ],
+    "activeIngredients": [
+      "Loratadine"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Cetirizine (Zyrtec)",
+    "genericName": "Cetirizine Hydrochloride",
+    "description": "Antihistamine for allergy symptoms.",
+    "dosage": "10mg tablet",
+    "form": "tablet",
+    "category": "Antihistamine",
+    "symptoms": [
+      "runny nose",
+      "sneezing",
+      "itchy eyes",
+      "hives",
+      "allergies"
+    ],
+    "contraindications": [
+      "known allergy to cetirizine"
+    ],
+    "sideEffects": [
+      "drowsiness",
+      "dry mouth"
+    ],
+    "activeIngredients": [
+      "Cetirizine Hydrochloride"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Ibuprofen (Advil, Motrin)",
+    "genericName": "Ibuprofen",
+    "description": "NSAID used for pain and inflammation relief.",
+    "dosage": "200mg tablet",
+    "form": "tablet",
+    "category": "Pain Relief",
+    "symptoms": [
+      "headache",
+      "fever",
+      "muscle pain",
+      "joint pain",
+      "inflammation",
+      "pain"
+    ],
+    "contraindications": [
+      "stomach ulcers",
+      "kidney problems",
+      "aspirin allergy",
+      "asthma"
+    ],
+    "sideEffects": [
+      "stomach upset",
+      "heartburn",
+      "dizziness"
+    ],
+    "activeIngredients": [
+      "Ibuprofen"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Acetaminophen (Tylenol)",
+    "genericName": "Acetaminophen",
+    "description": "Common pain reliever and fever reducer.",
+    "dosage": "500mg tablet",
+    "form": "tablet",
+    "category": "Pain Relief",
+    "symptoms": [
+      "headache",
+      "fever",
+      "muscle pain",
+      "body aches",
+      "pain"
+    ],
+    "contraindications": [
+      "severe liver disease"
+    ],
+    "sideEffects": [
+      "nausea",
+      "stomach pain"
+    ],
+    "activeIngredients": [
+      "Acetaminophen"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 201,
+    "name": "Naproxen (Aleve)",
+    "genericName": "Naproxen",
+    "description": "NSAID used for pain and inflammation, lasts longer than ibuprofen.",
+    "dosage": "220mg tablet",
+    "form": "tablet",
+    "category": "Pain Relief",
+    "symptoms": [
+      "fever",
+      "pain",
+      "headache",
+      "muscle pain"
+    ],
+    "contraindications": [
+      "stomach ulcers",
+      "kidney problems",
+      "aspirin allergy"
+    ],
+    "sideEffects": [
+      "stomach upset",
+      "heartburn"
+    ],
+    "activeIngredients": [
+      "Naproxen"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Sugar Land, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 202,
+    "name": "Fexofenadine (Allegra)",
+    "genericName": "Fexofenadine",
+    "description": "Non-drowsy antihistamine for seasonal allergies.",
+    "dosage": "180mg tablet",
+    "form": "tablet",
+    "category": "Antihistamine",
+    "symptoms": [
+      "allergies",
+      "sneezing",
+      "runny nose",
+      "itchy eyes"
+    ],
+    "contraindications": [
+      "known allergy to fexofenadine"
+    ],
+    "sideEffects": [
+      "headache",
+      "back pain"
+    ],
+    "activeIngredients": [
+      "Fexofenadine"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Baytown, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX"
+    ]
+  },
+  {
+    "id": 203,
+    "name": "Diphenhydramine (Benadryl)",
+    "genericName": "Diphenhydramine",
+    "description": "Antihistamine for allergies, often causes drowsiness. Also used for sleep.",
+    "dosage": "25mg tablet",
+    "form": "tablet",
+    "category": "Antihistamine",
+    "symptoms": [
+      "allergies",
+      "runny nose",
+      "hives",
+      "skin rash",
+      "sleep trouble"
+    ],
+    "contraindications": [
+      "asthma",
+      "glaucoma"
+    ],
+    "sideEffects": [
+      "drowsiness",
+      "dizziness",
+      "dry mouth"
+    ],
+    "activeIngredients": [
+      "Diphenhydramine"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX"
+    ]
+  },
+  {
+    "id": 204,
+    "name": "Fluticasone (Flonase)",
+    "genericName": "Fluticasone Propionate",
+    "description": "Nasal spray for nasal allergy symptoms.",
+    "dosage": "50mcg per spray",
+    "form": "nasal spray",
+    "category": "Antihistamine",
+    "symptoms": [
+      "allergies",
+      "nasal congestion",
+      "runny nose"
+    ],
+    "contraindications": [
+      "nasal injury or surgery"
+    ],
+    "sideEffects": [
+      "headache",
+      "sore throat",
+      "nosebleed"
+    ],
+    "activeIngredients": [
+      "Fluticasone Propionate"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 205,
+    "name": "Dextromethorphan (Robitussin DM)",
+    "genericName": "Dextromethorphan",
+    "description": "Cough suppressant for relieving dry cough.",
+    "dosage": "10mg/5mL syrup",
+    "form": "syrup",
+    "category": "Cough & Cold",
+    "symptoms": [
+      "cough"
+    ],
+    "contraindications": [
+      "do not use with MAOIs"
+    ],
+    "sideEffects": [
+      "dizziness",
+      "nausea"
+    ],
+    "activeIngredients": [
+      "Dextromethorphan"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "League City, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 206,
+    "name": "Guaifenesin (Mucinex)",
+    "genericName": "Guaifenesin",
+    "description": "Expectorant that helps loosen phlegm and thin bronchial secretions.",
+    "dosage": "600mg extended-release tablet",
+    "form": "tablet",
+    "category": "Cough & Cold",
+    "symptoms": [
+      "chest congestion",
+      "cough"
+    ],
+    "contraindications": [
+      "known allergy to guaifenesin"
+    ],
+    "sideEffects": [
+      "headache",
+      "nausea"
+    ],
+    "activeIngredients": [
+      "Guaifenesin"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 207,
+    "name": "Pseudoephedrine (Sudafed)",
+    "genericName": "Pseudoephedrine",
+    "description": "Decongestant for sinus and nasal congestion. Kept behind the pharmacy counter in Texas.",
+    "dosage": "30mg tablet",
+    "form": "tablet",
+    "category": "Cough & Cold",
+    "symptoms": [
+      "nasal congestion",
+      "sinus pressure"
+    ],
+    "contraindications": [
+      "high blood pressure",
+      "heart disease"
+    ],
+    "sideEffects": [
+      "nervousness",
+      "dizziness",
+      "sleeplessness"
+    ],
+    "activeIngredients": [
+      "Pseudoephedrine"
+    ],
+    "status": "Prescription Only",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "The Woodlands, TX"
+    ]
+  },
+  {
+    "id": 208,
+    "name": "Phenylephrine (Sudafed PE)",
+    "genericName": "Phenylephrine",
+    "description": "Decongestant for nasal congestion, available on shelves.",
+    "dosage": "10mg tablet",
+    "form": "tablet",
+    "category": "Cough & Cold",
+    "symptoms": [
+      "nasal congestion"
+    ],
+    "contraindications": [
+      "heart disease",
+      "high blood pressure",
+      "thyroid disease"
+    ],
+    "sideEffects": [
+      "nervousness",
+      "dizziness"
+    ],
+    "activeIngredients": [
+      "Phenylephrine"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 209,
+    "name": "Chloraseptic Spray",
+    "genericName": "Phenol",
+    "description": "Sore throat spray for temporary pain relief.",
+    "dosage": "1.4% oral anesthetic",
+    "form": "spray",
+    "category": "Sore Throat",
+    "symptoms": [
+      "sore throat",
+      "mouth pain"
+    ],
+    "contraindications": [
+      "do not use for more than 2 days"
+    ],
+    "sideEffects": [
+      "numbness"
+    ],
+    "activeIngredients": [
+      "Phenol"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Baytown, TX",
+      "League City, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 210,
+    "name": "Lozenges (Cepacol)",
+    "genericName": "Benzocaine, Menthol",
+    "description": "Sore throat lozenges for pain relief.",
+    "dosage": "15mg lozenge",
+    "form": "lozenge",
+    "category": "Sore Throat",
+    "symptoms": [
+      "sore throat"
+    ],
+    "contraindications": [
+      "allergy to benzocaine"
+    ],
+    "sideEffects": [
+      "numbness of mouth"
+    ],
+    "activeIngredients": [
+      "Benzocaine",
+      "Menthol"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX"
+    ]
+  },
+  {
+    "id": 211,
+    "name": "Bismuth Subsalicylate (Pepto-Bismol)",
+    "genericName": "Bismuth Subsalicylate",
+    "description": "Treats stomach upset, indigestion, heartburn, and diarrhea.",
+    "dosage": "262mg/15mL liquid",
+    "form": "liquid",
+    "category": "Stomach Upset",
+    "symptoms": [
+      "stomach upset",
+      "indigestion",
+      "heartburn",
+      "diarrhea"
+    ],
+    "contraindications": [
+      "aspirin allergy",
+      "bleeding problems"
+    ],
+    "sideEffects": [
+      "darkening of tongue or stool"
+    ],
+    "activeIngredients": [
+      "Bismuth Subsalicylate"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 212,
+    "name": "Loperamide (Imodium)",
+    "genericName": "Loperamide",
+    "description": "Used to treat diarrhea.",
+    "dosage": "2mg caplet",
+    "form": "caplet",
+    "category": "Stomach Upset",
+    "symptoms": [
+      "diarrhea"
+    ],
+    "contraindications": [
+      "bloody or black stool"
+    ],
+    "sideEffects": [
+      "dizziness",
+      "constipation"
+    ],
+    "activeIngredients": [
+      "Loperamide"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Baytown, TX",
+      "League City, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 213,
+    "name": "Simethicone (Gas-X)",
+    "genericName": "Simethicone",
+    "description": "Relieves pressure, bloating, and gas in the stomach and intestines.",
+    "dosage": "125mg softgel",
+    "form": "softgel",
+    "category": "Stomach Upset",
+    "symptoms": [
+      "gas",
+      "bloating",
+      "stomach pressure"
+    ],
+    "contraindications": [
+      "known hypersensitivity to simethicone"
+    ],
+    "sideEffects": [
+      "none common"
+    ],
+    "activeIngredients": [
+      "Simethicone"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 214,
+    "name": "Famotidine (Pepcid)",
+    "genericName": "Famotidine",
+    "description": "Acid reducer for heartburn and indigestion.",
+    "dosage": "20mg tablet",
+    "form": "tablet",
+    "category": "Acid Reflux",
+    "symptoms": [
+      "heartburn",
+      "acid indigestion",
+      "sour stomach"
+    ],
+    "contraindications": [
+      "kidney disease"
+    ],
+    "sideEffects": [
+      "headache",
+      "dizziness",
+      "constipation"
+    ],
+    "activeIngredients": [
+      "Famotidine"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 215,
+    "name": "Omeprazole (Prilosec OTC)",
+    "genericName": "Omeprazole",
+    "description": "Treats frequent heartburn (occurring 2 or more days a week).",
+    "dosage": "20mg tablet",
+    "form": "tablet",
+    "category": "Acid Reflux",
+    "symptoms": [
+      "heartburn"
+    ],
+    "contraindications": [
+      "trouble swallowing food",
+      "vomiting with blood"
+    ],
+    "sideEffects": [
+      "headache",
+      "stomach pain"
+    ],
+    "activeIngredients": [
+      "Omeprazole"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Baytown, TX",
+      "Pearland, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 216,
+    "name": "Tums",
+    "genericName": "Calcium Carbonate",
+    "description": "Antacid for relieving heartburn, sour stomach, and acid indigestion.",
+    "dosage": "750mg chewable tablet",
+    "form": "chewable tablet",
+    "category": "Acid Reflux",
+    "symptoms": [
+      "heartburn",
+      "acid indigestion"
+    ],
+    "contraindications": [
+      "high calcium levels"
+    ],
+    "sideEffects": [
+      "constipation",
+      "gas"
+    ],
+    "activeIngredients": [
+      "Calcium Carbonate"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 217,
+    "name": "Hydrocortisone Cream",
+    "genericName": "Hydrocortisone",
+    "description": "Topical cream for relief of skin irritation, rashes, and itching.",
+    "dosage": "1% cream",
+    "form": "cream",
+    "category": "Skin Issues",
+    "symptoms": [
+      "skin rash",
+      "insect bites",
+      "eczema",
+      "itching",
+      "sunburn"
+    ],
+    "contraindications": [
+      "do not use on broken skin without doctor's advice"
+    ],
+    "sideEffects": [
+      "burning or stinging at application site"
+    ],
+    "activeIngredients": [
+      "Hydrocortisone"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 218,
+    "name": "Neosporin",
+    "genericName": "Bacitracin, Neomycin, Polymyxin B",
+    "description": "Topical antibiotic ointment to prevent infection in minor cuts, scrapes, and burns.",
+    "dosage": "Triple antibiotic ointment",
+    "form": "ointment",
+    "category": "Minor Wounds",
+    "symptoms": [
+      "minor cuts",
+      "scrapes",
+      "burns"
+    ],
+    "contraindications": [
+      "allergy to any of the ingredients"
+    ],
+    "sideEffects": [
+      "skin rash",
+      "itching"
+    ],
+    "activeIngredients": [
+      "Bacitracin",
+      "Neomycin",
+      "Polymyxin B"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 219,
+    "name": "Melatonin",
+    "genericName": "Melatonin",
+    "description": "Dietary supplement to help with sleep.",
+    "dosage": "5mg tablet",
+    "form": "tablet",
+    "category": "Sleep Trouble",
+    "symptoms": [
+      "insomnia",
+      "sleep trouble"
+    ],
+    "contraindications": [
+      "autoimmune diseases"
+    ],
+    "sideEffects": [
+      "daytime sleepiness",
+      "dizziness"
+    ],
+    "activeIngredients": [
+      "Melatonin"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 220,
+    "name": "Metformin",
+    "genericName": "Metformin",
+    "description": "Medication used to treat type 2 diabetes.",
+    "dosage": "500mg tablet",
+    "form": "tablet",
+    "category": "Diabetes",
+    "symptoms": [
+      "diabetes",
+      "high blood sugar"
+    ],
+    "contraindications": [
+      "severe kidney disease",
+      "metabolic acidosis"
+    ],
+    "sideEffects": [
+      "diarrhea",
+      "nausea",
+      "stomach upset"
+    ],
+    "activeIngredients": [
+      "Metformin"
+    ],
+    "status": "Prescription Only",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX"
+    ]
+  },
+  {
+    "id": 221,
+    "name": "Insulin",
+    "genericName": "Insulin",
+    "description": "Hormone used to treat high blood sugar in people with diabetes.",
+    "dosage": "Varies",
+    "form": "injection",
+    "category": "Diabetes",
+    "symptoms": [
+      "diabetes"
+    ],
+    "contraindications": [
+      "hypoglycemia (low blood sugar)"
+    ],
+    "sideEffects": [
+      "low blood sugar",
+      "weight gain",
+      "rash at injection site"
+    ],
+    "activeIngredients": [
+      "Insulin"
+    ],
+    "status": "Prescription Only",
+    "availabilityRegion": [
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX"
+    ]
+  },
+  {
+    "id": 222,
+    "name": "Albuterol Inhaler",
+    "genericName": "Albuterol",
+    "description": "Bronchodilator used to treat or prevent bronchospasm.",
+    "dosage": "90mcg per actuation",
+    "form": "inhaler",
+    "category": "Asthma",
+    "symptoms": [
+      "asthma",
+      "wheezing",
+      "shortness of breath"
+    ],
+    "contraindications": [
+      "heart problems",
+      "high blood pressure"
+    ],
+    "sideEffects": [
+      "nervousness",
+      "shakiness",
+      "headache"
+    ],
+    "activeIngredients": [
+      "Albuterol"
+    ],
+    "status": "Prescription Only",
+    "availabilityRegion": [
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX"
+    ]
+  },
+  {
+    "id": 223,
+    "name": "Primatene Mist",
+    "genericName": "Epinephrine",
+    "description": "OTC inhaler for temporary relief of mild symptoms of intermittent asthma.",
+    "dosage": "0.125mg per inhalation",
+    "form": "inhaler",
+    "category": "Asthma",
+    "symptoms": [
+      "asthma (mild, intermittent)"
+    ],
+    "contraindications": [
+      "heart disease",
+      "high blood pressure",
+      "do not use if you have ever been hospitalized for asthma"
+    ],
+    "sideEffects": [
+      "increased heart rate",
+      "nervousness"
+    ],
+    "activeIngredients": [
+      "Epinephrine"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Baytown, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 224,
+    "name": "Polysporin",
+    "genericName": "Bacitracin, Polymyxin B",
+    "description": "Topical antibiotic ointment to prevent infection, suitable for those with neomycin allergies.",
+    "dosage": "Double antibiotic ointment",
+    "form": "ointment",
+    "category": "Minor Wounds",
+    "symptoms": [
+      "minor cuts",
+      "scrapes"
+    ],
+    "contraindications": [
+      "allergy to bacitracin or polymyxin B"
+    ],
+    "sideEffects": [
+      "skin rash",
+      "itching"
+    ],
+    "activeIngredients": [
+      "Bacitracin",
+      "Polymyxin B"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 225,
+    "name": "Hydrogen Peroxide",
+    "genericName": "Hydrogen Peroxide",
+    "description": "Topical antiseptic used to clean minor wounds and prevent infection.",
+    "dosage": "3% solution",
+    "form": "liquid",
+    "category": "Minor Wounds",
+    "symptoms": [
+      "minor cuts",
+      "scrapes"
+    ],
+    "contraindications": [
+      "do not use on deep wounds or serious burns"
+    ],
+    "sideEffects": [
+      "skin irritation",
+      "stinging"
+    ],
+    "activeIngredients": [
+      "Hydrogen Peroxide"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 226,
+    "name": "Alcohol Swabs",
+    "genericName": "Isopropyl Alcohol",
+    "description": "Antiseptic swabs used to clean skin before injections or to clean minor wounds.",
+    "dosage": "70% isopropyl alcohol pad",
+    "form": "swab",
+    "category": "Minor Wounds",
+    "symptoms": [
+      "skin cleansing"
+    ],
+    "contraindications": [
+      "do not use on open wounds or sensitive skin"
+    ],
+    "sideEffects": [
+      "dryness",
+      "skin irritation"
+    ],
+    "activeIngredients": [
+      "Isopropyl Alcohol"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  },
+  {
+    "id": 227,
+    "name": "Aspirin",
+    "genericName": "Acetylsalicylic Acid",
+    "description": "A common NSAID used to reduce pain, fever, and inflammation. Also used as a blood thinner.",
+    "dosage": "81mg tablet",
+    "form": "tablet",
+    "category": "Pain Relief",
+    "symptoms": [
+      "pain",
+      "headache",
+      "fever",
+      "inflammation"
+    ],
+    "contraindications": [
+      "aspirin allergy",
+      "bleeding disorders",
+      "stomach ulcers"
+    ],
+    "sideEffects": [
+      "stomach upset",
+      "heartburn"
+    ],
+    "activeIngredients": [
+      "Acetylsalicylic Acid"
+    ],
+    "status": "OTC",
+    "availabilityRegion": [
+      "Pasadena, TX",
+      "Baytown, TX",
+      "Sugar Land, TX",
+      "Pearland, TX",
+      "League City, TX",
+      "The Woodlands, TX",
+      "Katy, TX"
+    ]
+  }
+]

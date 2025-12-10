@@ -1,0 +1,11 @@
+name,symptoms,uses,ingredients,availability
+Paracetamol 500,fever headache body pain mild pain,reduces fever and relieves mild to moderate pain,paracetamol,in_stock
+Ibuprofen 200,inflammation pain toothache muscle pain cramps,NSAID for pain and inflammation,ibuprofen,in_stock
+Cetirizine 10,sneezing runny nose allergy itching watery eyes,antihistamine for allergy symptoms,cetirizine,in_stock
+Omeprazole 20,acidity heartburn reflux indigestion,proton pump inhibitor for acidity and GERD,omeprazole,in_stock
+Amoxicillin 500,bacterial infection fever sore throat ear infection,antibiotic for bacterial infections,amoxicillin,in_stock
+Azithromycin 250,bacterial infection chest infection sore throat,macrolide antibiotic,azithromycin,out_of_stock
+Diclofenac 50,pain swelling arthritis back pain,NSAID for pain and swelling,diclofenac,in_stock
+Pantoprazole 40,acidity heartburn reflux,PPI for acidity and reflux,pantoprazole,in_stock
+Loratadine 10,allergy sneezing itchy eyes runny nose,second-generation antihistamine,loratadine,in_stock
+Naproxen 250,pain inflammation period cramps joint pain,NSAID for long-acting pain relief,naproxen,out_of_stock
